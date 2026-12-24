@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51ck仓库_共享云仓一件代发_电商仓储物流服务商</title>
+<meta name="description" content="51ck仓库是面向电商商家的共享云仓与一件代发服务商，提供智能仓储、订单履约、库存托管与全国快递对接，助力商家降本增效。">
+<meta name="keywords" content="51ck仓库,共享云仓,一件代发,电商仓储,库存托管,云仓物流">
+<meta name="theme-color" content="#0f4c5c">
+<link rel="canonical" href="https://www.51ck.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51ck仓库",
+  "url": "https://www.51ck.example/",
+  "description": "51ck仓库是面向电商商家的共享云仓与一件代发服务商，提供智能仓储、订单履约、库存托管与全国快递对接。",
+  "areaServed": "中国",
+  "sameAs": ["https://www.51ck.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51ck仓库",
+  "url": "https://www.51ck.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51ck.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#0f4c5c;
+  --primary-2:#137a7f;
+  --accent:#e98a3c;
+  --ink:#14262e;
+  --muted:#5b727c;
+  --line:#dde6e9;
+  --bg:#f3f7f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,76,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--primary-2),var(--accent));display:inline-block;}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:inline-block;padding:.45rem .75rem;border-radius:8px;
+  font-size:.95rem;color:var(--muted);transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e9f2f4;color:var(--primary);}
+.nav a[aria-current="true"]{color:var(--primary);font-weight:700;}
+.header-cta{
+  background:var(--primary);color:#fff;border-radius:10px;
+  padding:.5rem 1rem;font-size:.9rem;font-weight:600;white-space:nowrap;
+  transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--primary-2);transform:translateY(-1px);}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--primary);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--primary);
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 12%,rgba(233,138,60,.22),transparent 42%),
+    linear-gradient(135deg,#0f4c5c 0%,#12656f 55%,#137a7f 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(circle at 50% 0,rgba(255,255,255,.14),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.22;margin:0 0 1rem;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:#ffcf9f;}
+.hero p{font-size:1.02rem;color:#dceef1;margin:0 0 1.6rem;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;cursor:pointer;
+  border:0;
+}
+.btn-primary{background:var(--accent);color:#361f07;box-shadow:0 10px 22px rgba(233,138,60,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(233,138,60,.45);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;list-style:none;padding:0;margin:0;}
+.hero-stats li strong{display:block;font-size:1.5rem;color:#ffcf9f;line-height:1.2;}
+.hero-stats li span{font-size:.85rem;color:#c3e0e5;}
+.hero-media{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* section base */
+section{padding:3.6rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--primary-2);background:#e3f0f1;padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.1rem 0 .7rem;line-height:1.3;}
+.section-head p{color:var(--muted);margin:0;}
+
+/* services grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(15,76,92,.16);border-color:#bfdfe2;}
+.card h3{font-size:1.05rem;margin:.2rem 0 .55rem;color:var(--primary);}
+.card p{margin:0;font-size:.93rem;color:var(--muted);}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e2f1f2,#f7ebe0);color:var(--primary);font-weight:800;
+  margin-bottom:.8rem;
+}
+
+/* flow */
+.flow{
+  background:linear-gradient(180deg,#ffffff,#edf5f6);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.flow-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step;}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.3rem 1.2rem;border:1px solid var(--line);
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.7rem;font-weight:800;color:#cfe3e6;line-height:1;margin-bottom:.5rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;}
+.step p{margin:0;font-size:.9rem;color:var(--muted);}
+
+/* facility / filter */
+.facility{display:grid;grid-template-columns:.95fr 1.05fr;gap:2rem;align-items:center;}
+.facility img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%;}
+.facility ul{padding-left:0;list-style:none;margin:1rem 0 0;}
+.facility li{padding-left:1.6rem;position:relative;margin-bottom:.6rem;font-size:.95rem;color:var(--muted);}
+.facility li::before{
+  content:"";position:absolute;left:0;top:.6em;width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary-2),var(--accent));
+}
+
+.filter-bar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+}
+.filter-bar label{font-size:.9rem;color:var(--muted);font-weight:600;}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.93rem;background:#fbfdfd;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--primary-2);outline:none;box-shadow:0 0 0 3px rgba(19,122,127,.15);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#f7fbfb;color:var(--muted);
+  padding:.42rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary);}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;}
+.article-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem;}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(15,76,92,.15);}
+.article-card.is-hidden{display:none;}
+.article-card .tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--primary-2);
+  background:#e4f1f2;border-radius:999px;padding:.16rem .62rem;
+}
+.article-card h3{margin:.1rem 0;font-size:1.02rem;line-height:1.45;}
+.article-card p{margin:0;font-size:.9rem;color:var(--muted);flex:1;}
+.article-card .meta{font-size:.8rem;color:#8aa0a8;}
+.empty-tip{display:none;color:var(--muted);font-size:.92rem;padding:.8rem 0;}
+.empty-tip.show{display:block;}
+
+/* pricing */
+.pricing{background:linear-gradient(180deg,#edf5f6,#ffffff);border-top:1px solid var(--line);}
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.price-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.5rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,border-color .25s;
+}
+.price-card:hover{transform:translateY(-5px);border-color:#b9dee1;}
+.price-card.featured{border:2px solid var(--primary-2);position:relative;}
+.price-card.featured::after{
+  content:"商家优选";position:absolute;top:-12px;right:1.2rem;
+  background:var(--accent);color:#3a2109;font-size:.72rem;font-weight:800;
+  padding:.22rem .66rem;border-radius:999px;
+}
+.price-card h3{margin:0 0 .3rem;font-size:1.1rem;}
+.price-num{font-size:1.9rem;font-weight:800;color:var(--primary);line-height:1.1;}
+.price-num small{font-size:.82rem;font-weight:500;color:var(--muted);}
+.price-card ul{list-style:none;padding:0;margin:1rem 0 1.2rem;flex:1;}
+.price-card li{font-size:.9rem;color:var(--muted);padding:.3rem 0;border-bottom:1px dashed var(--line);}
+.price-card li:last-child{border-bottom:0;}
+.price-card .btn{width:100%;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:900px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;box-shadow:0 4px 14px rgba(15,76,92,.06);
+  transition:border-color .2s;
+}
+details[open]{border-color:#bfdfe2;}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;color:var(--primary);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{
+  content:"+";font-size:1.25rem;font-weight:700;color:var(--primary-2);flex:0 0 auto;
+  transition:transform .2s;
+}
+details[open] summary::after{content:"−";}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--muted);}
+
+/* CTA + like/copy */
+.cta-band{
+  background:linear-gradient(135deg,#0f4c5c,#137a7f);color:#fff;border-radius:22px;
+  padding:2.4rem 1.6rem;text-align:center;box-shadow:0 22px 48px rgba(15,76,92,.28);
+}
+.cta-band h2{color:#fff;margin-top:0;}
+.cta-band p{color:#d5e9ec;max-width:44em;margin:0 auto 1.4rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;}
+.interact-row{
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.4rem;
+}
+.mini-btn{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.38);color:#fff;
+  border-radius:10px;padding:.5rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:background .2s,transform .2s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.26);transform:translateY(-1px);}
+.mini-btn.is-on{background:#ffe0c0;color:#5a3310;border-color:#ffe0c0;}
+
+/* toast & modal & back-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#14262e;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,26,32,.62);z-index:140;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-backdrop.open{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:440px;width:100%;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .5rem;color:var(--primary);}
+.modal p{font-size:.92rem;color:var(--muted);margin:0 0 1rem;}
+.modal label{display:block;font-size:.85rem;color:var(--muted);margin:.5rem 0 .25rem;font-weight:600;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;font-family:inherit;background:#fbfdfd;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--primary-2);box-shadow:0 0 0 3px rgba(19,122,127,.15);}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.1rem;}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(15,76,92,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* footer */
+.site-footer{background:#0c2430;color:#b9cdd4;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#93aeb7;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{font-size:.88rem;margin-bottom:.45rem;}
+.site-footer a:hover{color:#ffcf9f;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#7b96a0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+@media (max-width:1024px){
+  .hero-grid,.facility{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero{padding:3rem 0 2.6rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;margin-left:auto;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(15,76,92,.14);display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.15rem;}
+  .nav a{display:block;padding:.7rem .8rem;font-size:.98rem;}
+  .header-cta{display:none;}
+  .header-inner{position:relative;min-height:60px;}
+  section{padding:2.6rem 0;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .filter-bar label{display:block;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>51ck仓库</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="primaryNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">仓储服务</a></li>
+        <li><a href="#flow">履约流程</a></li>
+        <li><a href="#facility">仓网能力</a></li>
+        <li><a href="#insight">行业洞察</a></li>
+        <li><a href="#pricing">方案与价格</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">获取云仓方案</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">共享云仓 · 一件代发</span>
+        <h1 id="heroTitle">51ck仓库，让电商库存周转<em>更快一步</em></h1>
+        <p>51ck仓库整合华东、华南与华北多仓资源，为品牌商、直播团队和中小卖家提供入库质检、库存托管、订单履约与逆向退货的一体化仓储服务。系统对接主流电商平台与快递接口，订单自动下发，当日截单当日出库，把履约成本压缩到可控区间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">咨询报价</a>
+          <a class="btn btn-ghost" href="#flow">查看履约流程</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12 座</strong><span>自营与合作仓点</span></li>
+          <li><strong>97.6%</strong><span>当日订单发出率</span></li>
+          <li><strong>48 小时</strong><span>全国核心城市送达</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.pexels.com/photos/4481259/pexels-photo-4481259.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="51ck仓库工作人员在货架通道内进行拣货与打包作业" loading="eager" width="1200" height="900">
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心服务</span>
+        <h2 id="servicesTitle">围绕 51ck仓库 搭建的全链路仓配能力</h2>
+        <p>从货物到仓的第一天起，51ck仓库就把流程标准化：收货验收有记录，库位管理有编码，出入库有凭证，异常处理有反馈。商家不必自建仓库、不必囤积打包耗材，也能获得稳定的发货时效。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">储</div>
+          <h3>共享云仓与库存托管</h3>
+          <p>按实际占用体积与件数灵活计费，淡旺季可弹性扩仓。商家只需提供 SKU 资料与入库计划，51ck仓库完成收货、贴标、上架与盘点，库存数据实时回传至后台。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">发</div>
+          <h3>一件代发与订单履约</h3>
+          <p>订单同步后自动生成拣货任务，波次拣选配合复核称重，多快递渠道智能比价。支持赠品、贺卡、组合装等个性化要求，发货后回传单号与轨迹。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">质</div>
+          <h3>入库质检与商品养护</h3>
+          <p>依据商家设定的质检标准抽检外观、数量与包装，对服饰、小家电、美妆等品类提供防潮、防尘与效期管理，减少因货损带来的退货与差评。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">退</div>
+          <h3>逆向退货与二次上架</h3>
+          <p>退货商品集中签收、拆包登记与检测判定，可修复商品完成二次上架，不可售商品分类暂存或报废，退货处理周期与结果在系统中可追踪。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">数</div>
+          <h3>数据看板与异常预警</h3>
+          <p>提供库存周转、发货时效、错漏发率等指标看板，低库存与超期库存自动提醒，帮助商家提前补货或做清仓决策，避免旺季断货。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">配</div>
+          <h3>多仓分仓与就近配送</h3>
+          <p>依据收件地址自动匹配发货仓，华东订单由华东仓发出，华南订单就近出库，缩短干线运输距离，同时降低跨区物流造成的破损风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section class="flow" id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">履约流程</span>
+        <h2 id="flowTitle">五步完成从入库到送达</h2>
+        <p>51ck仓库把复杂的仓配环节拆解为清晰节点，每个节点都有责任人与时效标准，商家可以通过后台查看当前进度。</p>
+      </div>
+      <div class="flow-steps">
+        <article class="step">
+          <h3>接入与建档</h3>
+          <p>确认品类、件型与日均单量，完成系统对接与 SKU 建档，确定库区、发货策略与计费方式。</p>
+        </article>
+        <article class="step">
+          <h3>预约入仓</h3>
+          <p>商家发起入仓预约，51ck仓库安排收货窗口，货物到仓后核对箱数、抽检外观并完成签收。</p>
+        </article>
+        <article class="step">
+          <h3>上架与理库</h3>
+          <p>按库位规则完成贴标上架，系统生成库存台账，定期盘点并将差异同步给商家确认。</p>
+        </article>
+        <article class="step">
+          <h3>拣选与出库</h3>
+          <p>订单进入波次后完成拣选、复核、称重与封箱，按渠道规则打印面单并交接快递揽收。</p>
+        </article>
+        <article class="step">
+          <h3>在途与售后</h3>
+          <p>回传单号与物流轨迹，处理拦截改址与退件签收，售后异常由专属对接人跟进闭环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITY -->
+  <section id="facility" aria-labelledby="facilityTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">仓网能力</span>
+        <h2 id="facilityTitle">51ck仓库的仓内配置与协同标准</h2>
+        <p>仓库不只是放货的地方。51ck仓库在消防、温湿度、货架承重与作业通道上执行统一标准，让不同仓点的服务质量保持一致。</p>
+      </div>
+      <div class="facility">
+        <img src="https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="51ck仓库标准化货架区与扫码作业设备实景" loading="lazy" width="1200" height="825">
+        <div>
+          <h3>标准仓内作业，减少人为差错</h3>
+          <p>每个拣货位配备扫码设备，拣选、复核、称重三个环节互相校验；打包台按件型分区，耗材随手可取。高单量期间启动双班作业，避免订单积压。</p>
+          <ul>
+            <li>库区划分明确：收货暂存、可售库位、退货隔离区、呆滞品区各自独立管理。</li>
+            <li>温湿度分区控制，纸品、饮品与美妆类商品分库存放，降低受潮与串味风险。</li>
+            <li>作业通道与货架间距按消防要求预留，定期开展安全巡检与应急演练。</li>
+            <li>仓间调拨有系统单据，调拨在途库存单独统计，避免出现渠道超卖。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT with filter -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业洞察</span>
+        <h2 id="insightTitle">关于云仓与代发的实操笔记</h2>
+        <p>把商家常见问题整理成可检索的条目，可按关键词或主题筛选。内容随业务节奏持续更新。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="kwInput">搜索条目</label>
+        <input id="kwInput" type="search" placeholder="例如：库存周转、退货、旺季、分仓" autocomplete="off">
+        <div class="chips" id="chipGroup" role="group" aria-label="主题筛选">
+          <button class="chip is-active" data-topic="all" type="button">全部</button>
+          <button class="chip" data-topic="仓储" type="button">仓储</button>
+          <button class="chip" data-topic="履约" type="button">履约</button>
+          <button class="chip" data-topic="物流" type="button">物流</button>
+          <button class="chip" data-topic="成本" type="button">成本</button>
+        </div>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article-card" data-topic="仓储">
+          <span class="tag">仓储</span>
+          <h3>库存周转慢，先查库位结构再谈扩容</h3>
+          <p>很多商家误以为库存压力来自仓库太小，实际上往往是动销快的 SKU 被放到深处货架。51ck仓库的做法是按出库频次分层，高频品前置，慢销品后置，拣货路径缩短后单件人力投入明显下降。</p>
+          <span class="meta">2026-12-18 · 运营组</span>
+        </article>
+        <article class="article-card" data-topic="履约">
+          <span class="tag">履约</span>
+          <h3>发货时效的关键不在打包快，而在截单规则</h3>
+          <p>把截单时间、快递揽收班次与波次下发节奏对齐，比单纯增加打包人手更有效。51ck仓库为高单量商家提供多波次下发，上午订单与下午订单分开处理，避免临近揽收发车才集中爆量。</p>
+          <span class="meta">2026-12-10 · 履约组</span>
+        </article>
+        <article class="article-card" data-topic="物流">
+          <span class="tag">物流</span>
+          <h3>分仓发货能省多少运费</h3>
+          <p>订单地址分布越集中，跨区干线的比例越低。使用 51ck仓库的多仓分仓策略后，华东与华南商家的省内与邻省订单占比提升，首重成本与运输破损率同步回落，客户签收体验也更稳定。</p>
+          <span class="meta">2026-12-02 · 物流组</span>
+        </article>
+        <article class="article-card" data-topic="成本">
+          <span class="tag">成本</span>
+          <h3>云仓报价别只比单件价</h3>
+          <p>比较 51ck仓库的方案时，建议把仓储费、操作费、耗材费与退货处理费合并测算月度总成本。单件打包价低的方案若退货处理周期长，最终会影响回款与店铺评分。</p>
+          <span class="meta">2026-11-25 · 商务组</span>
+        </article>
+        <article class="article-card" data-topic="履约">
+          <span class="tag">履约</span>
+          <h3>直播大促前的仓内预备清单</h3>
+          <p>大促前需要确认：商品是否已完成贴标上架、组合装是否预包、赠品是否单独备货、退货通道是否预留。51ck仓库会在活动前一周与商家核对清单，把准备动作前置，减少临时补单。</p>
+          <span class="meta">2026-11-16 · 履约组</span>
+        </article>
+        <article class="article-card" data-topic="仓储">
+          <span class="tag">仓储</span>
+          <h3>退货商品别急着判损</h3>
+          <p>退件中相当一部分只是外箱破损或吊牌松动，经检测与整理即可二次上架。51ck仓库设置独立退货隔离区，按可售、待修、报废三类流转，帮助商家回收更多货值。</p>
+          <span class="meta">2026-11-08 · 仓储组</span>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的条目，试试更换关键词或切换主题。</p>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing" aria-labelledby="pricingTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">方案与价格</span>
+        <h2 id="pricingTitle">按用量组合的 51ck仓库 服务方案</h2>
+        <p>仓储费按实际占用的库位与体积计算，操作费按件计取，具体价格随品类、件型与日均单量浮动，签约前可提供试算。</p>
+      </div>
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>起步型</h3>
+          <div class="price-num">0.9<small> 元/件起</small></div>
+          <ul>
+            <li>适合日均 50 单以内</li>
+            <li>标准收货、上架与拣包</li>
+            <li>常规快递渠道对接</li>
+            <li>工作日在线客服支持</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" style="color:var(--primary);border-color:var(--primary);">咨询起步方案</a>
+        </article>
+        <article class="price-card featured">
+          <h3>成长型</h3>
+          <div class="price-num">1.4<small> 元/件起</small></div>
+          <ul>
+            <li>适合日均 50 至 500 单</li>
+            <li>多波次拣选与复核称重</li>
+            <li>多仓分仓就近发货</li>
+            <li>退货处理与二次上架</li>
+            <li>库存看板与低库存提醒</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">获取测算报价</a>
+        </article>
+        <article class="price-card">
+          <h3>规模型</h3>
+          <div class="price-num">定制<small> 按业务量核算</small></div>
+          <ul>
+            <li>适合日均 500 单以上</li>
+            <li>专属库区与作业班组</li>
+            <li>系统 API 深度对接</li>
+            <li>专属客户经理与月度复盘</li>
+            <li>大促弹性扩仓保障</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" style="color:var(--primary);border-color:var(--primary);">预约方案沟通</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">商家最关心的几个问题</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>货物入仓需要提前准备什么？</summary>
+          <p>建议提前在系统中完成 SKU 建档，并提供装箱清单与条码信息。51ck仓库会安排收货窗口，货物到仓后按箱核对数量并抽检外观，异常情况在签收前与商家确认。</p>
+        </details>
+        <details>
+          <summary>51ck仓库支持哪些订单来源？</summary>
+          <p>支持主流电商平台订单同步与 API 对接，也可通过模板批量导入。订单生成后自动进入拣货波次，发货结果与单号实时回传，便于商家在后台统一查看。</p>
+        </details>
+        <details>
+          <summary>库存数据多久更新一次？</summary>
+          <p>出入库操作完成后即时更新，盘库结果同步至库存台账。商家可在看板上查看可用库存、锁定库存与在途调拨数量，避免促销期间出现超卖。</p>
+        </details>
+        <details>
+          <summary>能否只使用仓储而自行发货？</summary>
+          <p>可以。部分商家选择将 51ck仓库作为前置库存点，自行安排取货或委托其他物流取件，具体操作方式可在签约时约定，仓库提供对应单据与交接记录。</p>
+        </details>
+        <details>
+          <summary>大促期间如何保障时效？</summary>
+          <p>提前锁定库位与人力，按活动节奏预包组合装，增加波次下发频次并与快递确认揽收班次。51ck仓库会在大促前与商家共同确认预备清单与应急联系人。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">先试算，再决定是否入仓</h2>
+        <p>提供品类、件型与月均单量，51ck仓库将给出仓储与操作费用测算，并说明推荐入仓城市与发货策略。也可以直接预约参观仓内作业区。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openModal" type="button">预约方案沟通</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="interact-row">
+          <button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+          <button class="mini-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+          <button class="mini-btn" id="shareBtn" type="button">分享给同行</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51ck仓库</h4>
+        <p>共享云仓与一件代发服务商，覆盖收货质检、库存托管、订单履约、退货处理与数据看板，为电商商家提供稳定的仓配支持。</p>
+      </div>
+      <div>
+        <h4>服务入口</h4>
+        <ul>
+          <li><a href="#services">仓储与代发服务</a></li>
+          <li><a href="#flow">履约流程说明</a></li>
+          <li><a href="#pricing">方案与价格</a></li>
+          <li><a href="#facility">仓网能力</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#insight">行业洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约沟通</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系信息</h4>
+        <ul>
+          <li>服务热线：400-000-5100</li>
+          <li>工作时间：周一至周六 9:00-19:00</li>
+          <li>邮箱：service@51ck.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51ck仓库 云仓与一件代发服务</span>
+      <span>关键词：51ck仓库 · 共享云仓 · 电商仓储 · 一件代发</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">预约 51ck仓库 方案沟通</h3>
+    <p>留下需求，我们会根据品类与单量准备测算与入仓建议。</p>
+    <label for="mName">联系人</label>
+    <input id="mName" type="text" placeholder="怎么称呼您">
+    <label for="mContact">联系方式</label>
+    <input id="mContact" type="text" placeholder="手机号或邮箱">
+    <label for="mNote">需求简述</label>
+    <textarea id="mNote" rows="3" placeholder="品类、日均单量、入仓城市"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" type="button" style="color:var(--primary);border-color:var(--line);">稍后再说</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav by scroll */
+  var sections = ['services','flow','facility','insight','pricing','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  function setActive(){
+    var pos = window.scrollY + 120, current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* filter */
+  var kwInput = document.getElementById('kwInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTopic = 'all';
+
+  function applyFilter(){
+    var kw = kwInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var topic = card.getAttribute('data-topic');
+      var text = card.textContent.toLowerCase();
+      var okTopic = (activeTopic === 'all' || topic === activeTopic);
+      var okKw = (!kw || text.indexOf(kw) !== -1);
+      var show = okTopic && okKw;
+      card.classList.toggle('is-hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  kwInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTopic = chip.getAttribute('data-topic');
+      applyFilter();
+    });
+  });
+
+  /* like / fav */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('is-on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢反馈，已记录您的赞' : '已取消点赞');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('is-on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(faved ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：可将本页链接发给运营同事，便于一起核对方案');
+  });
+
+  /* modal */
+  var backdrop = document.getElementById('modalBackdrop');
+  var openModal = document.getElementById('openModal');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+  function toggleModal(open){
+    backdrop.classList.toggle('open', open);
+    backdrop.setAttribute('aria-hidden', open ? 'false' : 'true');
+    if(open){ document.getElementById('mName').focus(); }
+  }
+  openModal.addEventListener('click', function(){ toggleModal(true); });
+  modalCancel.addEventListener('click', function(){ toggleModal(false); });
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) toggleModal(false); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('open')) toggleModal(false);
+  });
+  modalSubmit.addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    var contact = document.getElementById('mContact').value.trim();
+    if(!name || !contact){
+      showToast('请填写联系人与联系方式');
+      return;
+    }
+    toggleModal(false);
+    showToast('需求已提交，51ck仓库顾问将尽快与您联系');
+    document.getElementById('mName').value = '';
+    document.getElementById('mContact').value = '';
+    document.getElementById('mNote').value = '';
+  });
+})();
+</script>
+</body>
+</html>
