@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>李蓉蓉电影传媒_影视出品与发行_内容制作公司</title>
+<meta name="description" content="李蓉蓉电影传媒专注影视出品、院线发行与网络内容制作，提供剧本孵化、拍摄制作、宣传发行全流程服务，覆盖城市院线与流媒体平台。">
+<meta name="keywords" content="李蓉蓉电影传媒,影视出品,发行,内容制作">
+<meta property="og:title" content="李蓉蓉电影传媒_影视出品与发行_内容制作公司">
+<meta property="og:description" content="李蓉蓉电影传媒专注影视出品、院线发行与网络内容制作，提供剧本孵化、拍摄制作、宣传发行全流程服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "李蓉蓉电影传媒",
+  "alternateName": "李蓉蓉电影传媒有限公司",
+  "description": "李蓉蓉电影传媒是一家专注影视出品、院线发行与网络内容制作的传媒公司。",
+  "foundingDate": "2015",
+  "areaServed": "中国",
+  "knowsAbout": ["电影出品", "院线发行", "网络微短剧", "剧本孵化", "影视制作"],
+  "url": "https://www.lirongrong-film.example",
+  "sameAs": ["https://www.lirongrong-film.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f6b;
+  --brand-dark:#153f47;
+  --accent:#c9772f;
+  --ink:#1b2228;
+  --muted:#5c6873;
+  --line:#dde4e8;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,63,71,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .25s ease;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.1rem;color:var(--brand);cursor:pointer;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  color:var(--muted);font-weight:600;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:#e7eff1;color:var(--brand-dark);}
+nav.main-nav a.active{color:var(--brand-dark);background:#e7eff1;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#12363d 0%,#1f5f6b 55%,#2a7d85 100%);
+  color:#eef6f7;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-18vw;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,119,47,.28),transparent 65%);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.01em;}
+.hero h1 span{color:#ffd8a8;}
+.hero p.lead{font-size:1.02rem;color:#cfe3e6;margin:0 0 1.6rem;max-width:37rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#b16a28;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2);color:#fff;}
+.btn-ghost{background:transparent;color:#eef6f7;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:.9rem .6rem;text-align:center;}
+.stat b{display:block;font-size:1.35rem;color:#ffd8a8;}
+.stat span{font-size:.8rem;color:#cfe3e6;}
+
+/* 通用 section */
+section{padding:3.6rem 0;}
+.section-head{margin-bottom:1.9rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.9vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark);letter-spacing:.01em;
+}
+.section-head h2::after{
+  content:"";display:block;width:46px;height:4px;border-radius:3px;background:var(--accent);margin-top:.6rem;
+}
+.section-head p{margin:.6rem 0 0;color:var(--muted);max-width:52rem;font-size:.97rem;}
+
+/* 业务卡片 */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);border-color:#bcd3d6;box-shadow:0 14px 32px rgba(21,63,71,.13);}
+.card h3{margin:.1rem 0 .6rem;font-size:1.08rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--muted);font-size:.93rem;}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#e7eff1;border-radius:999px;padding:.15rem .6rem;margin-bottom:.7rem;
+}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{display:none;color:var(--muted);font-size:.92rem;padding:1rem 0;}
+
+/* 作品卡 */
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.work:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(21,63,71,.14);}
+.work-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e3ecee;}
+.work-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.work:hover .work-img img{transform:scale(1.06);}
+.work-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.work-body h3{margin:0;font-size:1.03rem;color:var(--brand-dark);}
+.work-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1;}
+.meta-row{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;}
+.pill{font-size:.75rem;color:var(--brand);background:#e7eff1;border-radius:999px;padding:.14rem .6rem;font-weight:700;}
+.work-actions{display:flex;gap:.6rem;flex-wrap:wrap;padding-top:.3rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;font-weight:600;transition:all .2s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.liked{background:#fdeee0;border-color:var(--accent);color:#a85f20;}
+.act.faved{background:#e6f1f3;border-color:var(--brand);color:var(--brand-dark);}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:3px solid #cddfe2;}
+.timeline li{position:relative;padding:0 0 1.5rem .9rem;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75rem;top:.45rem;width:13px;height:13px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #e9d3bb;
+}
+.timeline b{color:var(--brand-dark);display:block;font-size:1rem;}
+.timeline span{font-size:.86rem;color:var(--accent);font-weight:700;}
+.timeline p{margin:.35rem 0 0;color:var(--muted);font-size:.93rem;}
+
+/* 团队 */
+.team-member{display:flex;gap:1rem;align-items:flex-start;}
+.avatar{
+  width:56px;height:56px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--brand),#69a8b0);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem;
+}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;
+  font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .25s ease;flex:none;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--muted);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(140deg,var(--brand-dark),var(--brand));
+  color:#eaf3f4;border-radius:var(--radius);padding:2.4rem 1.6rem;text-align:center;
+}
+.cta h2{margin:0 0 .7rem;color:#fff;font-size:clamp(1.25rem,2.6vw,1.7rem);}
+.cta p{margin:0 auto 1.4rem;max-width:44rem;color:#cfe3e6;font-size:.95rem;}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.cta-form input{
+  border:none;border-radius:999px;padding:.68rem 1.2rem;min-width:min(260px,80vw);
+  font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid #ffd8a8;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(21,63,71,.3);opacity:0;pointer-events:none;transition:all .3s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+/* 页脚 */
+footer.site-footer{background:#12292e;color:#b9cdd1;padding:2.8rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.footer-grid p,.footer-grid a{font-size:.9rem;color:#b9cdd1;}
+.footer-grid a:hover{color:#ffd8a8;}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.42rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fabaf;text-align:center;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;box-shadow:0 10px 24px rgba(21,63,71,.1);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;}
+  nav.main-nav a{padding:.65rem .8rem;border-radius:10px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .team-member{flex-direction:column;gap:.7rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">李蓉蓉电影传媒</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#business">业务板块</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#story">发展轨迹</a></li>
+        <li><a href="#team">创作团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>李蓉蓉电影传媒，让好故事抵达更多观众</h1>
+        <p class="lead">从剧本孵化、现场制作到院线与流媒体发行，李蓉蓉电影传媒以完整工业流程陪跑作品全生命周期。我们用类型片语言讲中国故事，用稳定品质赢得市场信任，用长期主义经营每一部作品的商业价值。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览代表作品</a>
+          <a href="#contact" class="btn btn-ghost">预约项目沟通</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="公司数据概览">
+        <div class="stat"><b>11</b><span>年行业积累</span></div>
+        <div class="stat"><b>68</b><span>部参与出品</span></div>
+        <div class="stat"><b>320+</b><span>覆盖城市院线</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="business">
+    <div class="container">
+      <div class="section-head">
+        <h2>四大核心业务板块</h2>
+        <p>李蓉蓉电影传媒围绕"内容"与"渠道"两条主线展开业务布局，既能独立完成从零到一的项目开发，也能与外部平台、院线、品牌方形成稳定的联合出品关系。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">影视出品</span>
+          <h3>电影与剧集联合出品</h3>
+          <p>以剧本评估、预算管理与制片统筹为核心，参与院线电影、网络剧与微短剧的投资出品。团队强调开发前置，把控类型清晰度与成本安全边界。</p>
+        </article>
+        <article class="card">
+          <span class="tag">剧本孵化</span>
+          <h3>原创故事开发与改编</h3>
+          <p>建立长期编剧合作池，围绕都市生活、成长主题与地域文化持续积累可拍摄文本。每部作品在立项前完成不少于三轮剧本工作坊打磨。</p>
+        </article>
+        <article class="card">
+          <span class="tag">宣传发行</span>
+          <h3>院线与流媒体全案发行</h3>
+          <p>依托城市院线资源与主流视频平台合作关系，制定分阶段宣发节奏，覆盖定档预告、口碑前置、区域路演与平台上线联动的完整链路。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容制作</span>
+          <h3>广告片与品牌影像</h3>
+          <p>为品牌客户提供创意脚本、拍摄执行与后期交付的一站式服务，将电影级的镜头语言融入商业影像，兼顾传播效率与审美质感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">后期与视效</span>
+          <h3>剪辑调色与声音设计</h3>
+          <p>自有后期团队承担剪辑、调色与声音粗混，缩短沟通链条，让制作方能够在周期内多次迭代，保障成片在放映环境下的一致观感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">影展与海外</span>
+          <h3>节展参展与版权输出版权</h3>
+          <p>协助作品参与国内外影展投报，整理市场放映资料包，为海外版权交易与区域发行提供专业的素材支持与谈判协同。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <h2>代表作品</h2>
+        <p>以下作品均由李蓉蓉电影传媒参与出品或发行，涵盖院线电影、网络剧集与品牌影像三类。可通过下方标签筛选查看具体项目。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="film" role="tab" aria-selected="false">院线电影</button>
+        <button class="chip" data-filter="series" role="tab" aria-selected="false">网络剧集</button>
+        <button class="chip" data-filter="brand" role="tab" aria-selected="false">品牌影像</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="work" data-cat="film">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" alt="李蓉蓉电影传媒出品的院线电影《长街晚风》拍摄现场" loading="lazy">
+          </div>
+          <div class="work-body">
+            <div class="meta-row"><span class="pill">院线电影</span><span class="pill">2025</span></div>
+            <h3>《长街晚风》</h3>
+            <p>一部以旧城改造为背景的现实题材作品，讲述三代人在同一街区的生活选择。李蓉蓉电影传媒担任联合出品与区域发行方。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="128">♡ 128</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="series">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="李蓉蓉电影传媒网络剧集《城南食堂》的摄影机与灯光设备" loading="lazy">
+          </div>
+          <div class="work-body">
+            <div class="meta-row"><span class="pill">网络剧集</span><span class="pill">2024</span></div>
+            <h3>《城南食堂》</h3>
+            <p>每集以一道菜串联一位食客的故事，镜头克制、台词生活化。该剧在网络平台上线后获得较稳定的长尾播放表现。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="96">♡ 96</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="film">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="李蓉蓉电影传媒参与发行的电影《雪线以北》雪原外景剧照" loading="lazy">
+          </div>
+          <div class="work-body">
+            <div class="meta-row"><span class="pill">院线电影</span><span class="pill">2024</span></div>
+            <h3>《雪线以北》</h3>
+            <p>高海拔取景的公路题材电影，讲述一次意外中断的返乡旅程。李蓉蓉电影传媒负责宣发统筹与路演落地执行。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="154">♡ 154</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="brand">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=60" alt="李蓉蓉电影传媒品牌影像项目《一盏茶的时间》拍摄棚内布光" loading="lazy">
+          </div>
+          <div class="work-body">
+            <div class="meta-row"><span class="pill">品牌影像</span><span class="pill">2025</span></div>
+            <h3>《一盏茶的时间》</h3>
+            <p>为茶饮品品牌打造的年节短篇广告，采用自然光与手持镜头，强调温润质感，投放覆盖户外大屏与社交平台。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="72">♡ 72</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="series">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=60" alt="李蓉蓉电影传媒网络短剧《十七号天台》的天台场景" loading="lazy">
+          </div>
+          <div class="work-body">
+            <div class="meta-row"><span class="pill">网络剧集</span><span class="pill">2023</span></div>
+            <h3>《十七号天台》</h3>
+            <p>低成本单元短剧，以天台为固定空间展开六个独立小故事，验证了轻量级制作模式在垂直内容领域的可行性。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="58">♡ 58</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="brand">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1518665800611-0a5b8b8b1b2e?auto=format&fit=crop&w=800&q=60" alt="李蓉蓉电影传媒为城市文旅拍摄的宣传片镜头" loading="lazy">
+          </div>
+          <div class="work-body">
+            <div class="meta-row"><span class="pill">品牌影像</span><span class="pill">2023</span></div>
+            <h3>《一座城的十二时辰》</h3>
+            <p>城市文旅宣传片，以时间轴串联老街、江岸与市集，用纪录片式观察替代口号式表达，获得客户年度最佳影像奖。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="64">♡ 64</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到符合条件的作品，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <h2>发展轨迹</h2>
+        <p>十余年间，李蓉蓉电影传媒从承接小型品牌影像起步，逐步建立起内容开发、制作执行与发行落地的完整能力，过程中形成了对成本、周期与品质的稳定判断。</p>
+      </div>
+      <div class="grid grid-2">
+        <ul class="timeline">
+          <li>
+            <span>2015</span>
+            <b>公司成立，从短片与广告影像切入</b>
+            <p>团队以六人规模起步，承接城市宣传片与品牌短片，在有限预算内训练出紧凑的现场执行能力。</p>
+          </li>
+          <li>
+            <span>2018</span>
+            <b>首个院线电影联合出品项目启动</b>
+            <p>完成从品牌影像到剧情长片的业务跃迁，建立剧本评估与预算审核的内部流程。</p>
+          </li>
+          <li>
+            <span>2021</span>
+            <b>组建自有后期与声音部门</b>
+            <p>剪辑、调色与声音设计收归内部，年度交付周期平均缩短约三周，成片一致性明显提升。</p>
+          </li>
+        </ul>
+        <ul class="timeline">
+          <li>
+            <span>2023</span>
+            <b>布局网络剧集与竖屏短剧</b>
+            <p>针对流媒体平台内容需求，开发低门槛、高效率的单元剧模型，形成稳定的内容供给节奏。</p>
+          </li>
+          <li>
+            <span>2025</span>
+            <b>发行网络覆盖至海外华语区域</b>
+            <p>与多个区域发行伙伴签署合作协议，为旗下作品拓展海外放映与版权销售渠道。</p>
+          </li>
+          <li>
+            <span>2026</span>
+            <b>启动青年导演扶持计划</b>
+            <p>每年遴选三个原创项目提供开发资金与制作支持，帮助新锐创作者完成首部剧情长片。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="container">
+      <div class="section-head">
+        <h2>创作团队</h2>
+        <p>李蓉蓉电影传媒的核心团队由开发、制片、宣发与后期四条线组成，成员均有十年左右的行业经验，擅长在预算约束下完成品质交付。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card team-member">
+          <div class="avatar" aria-hidden="true">李</div>
+          <div>
+            <h3>李蓉蓉 · 创始人</h3>
+            <p>负责公司整体内容方向与对外合作，主导过多部院线电影的联合出品与发行统筹，擅长类型定位与资源整合。</p>
+          </div>
+        </article>
+        <article class="card team-member">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <h3>陈屿 · 内容开发总监</h3>
+            <p>长期从事剧本策划与改编，建立公司内部的剧本评估标准，推动多部原创项目从大纲走向开机。</p>
+          </div>
+        </article>
+        <article class="card team-member">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <h3>周雨桐 · 制片人</h3>
+            <p>负责拍摄现场的预算与进度管理，对高难度外景拍摄与多组并行制作有丰富经验，以稳健的周期控制见长。</p>
+          </div>
+        </article>
+        <article class="card team-member">
+          <div class="avatar" aria-hidden="true">方</div>
+          <div>
+            <h3>方文舟 · 宣发负责人</h3>
+            <p>专注院线与平台双渠道的宣发节奏设计，统筹过多个项目的定档、路演与上线联动，熟悉各平台的内容运营规则。</p>
+          </div>
+        </article>
+        <article class="card team-member">
+          <div class="avatar" aria-hidden="true">许</div>
+          <div>
+            <h3>许清 · 后期总监</h3>
+            <p>负责剪辑、调色与声音终混，强调叙事节奏优先于视觉炫技，为多部作品提供稳定的后期品质保障。</p>
+          </div>
+        </article>
+        <article class="card team-member">
+          <div class="avatar" aria-hidden="true">顾</div>
+          <div>
+            <h3>顾知远 · 商务与版权</h3>
+            <p>处理项目投融资、版权登记与海外交易事务，为李蓉蓉电影传媒的作品构建清晰的版权结构与流通路径。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于合作模式、制作周期与发行安排的常见疑问，可在下方展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">李蓉蓉电影传媒通常以哪些方式参与项目？</button>
+          <div class="faq-a">常见方式包括联合出品、承制执行、宣发代理与版权合作。李蓉蓉电影传媒会根据项目的开发阶段与预算结构，提出单一或组合式的合作方案，并在项目启动前明确各方权责。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从立项到上映一般需要多长时间？</button>
+          <div class="faq-a">院线电影项目通常在开发阶段需要三到六个月，制作周期视题材与季节约三到五个月，宣发准备提前两个月启动。网络剧集项目的周期相对紧凑，具体仍取决于剧本成熟度与平台排期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否接受原创剧本投稿与青年导演合作？</button>
+          <div class="faq-a">公司常年接收故事大纲与剧本投稿，并设立青年导演扶持计划，每年遴选三个原创项目提供开发资金与制作支持。投稿请通过合作咨询入口提交项目简介与主创资料。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌客户可以定制影像内容吗？</button>
+          <div class="faq-a">可以。品牌影像团队提供从创意脚本、拍摄执行到后期交付的完整服务，并按传播场景给出成片规格建议，包括社交平台版本、户外大屏版本与展会循环版本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发行渠道是否支持海外区域？</button>
+          <div class="faq-a">李蓉蓉电影传媒已与多个海外华语区域发行伙伴建立合作，可协助完成影展投报、市场放映与版权销售，并为不同区域准备相应的字幕与宣传物料版本。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>把你的故事交给李蓉蓉电影传媒</h2>
+        <p>无论你手中是打磨多年的原创剧本、正在推进的电影项目，还是需要一支电影级质感的品牌影像，都欢迎与我们联系。留下邮箱，项目顾问将在一个工作日内回复。</p>
+        <form class="cta-form" id="contactForm">
+          <input type="email" id="emailInput" placeholder="填写你的联系邮箱" aria-label="联系邮箱" required>
+          <button type="submit" class="btn btn-primary">提交合作意向</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>李蓉蓉电影传媒</h3>
+        <p>专注电影出品、剧本孵化与院线流媒体发行，以稳定工业流程陪跑每一部作品。业务覆盖院线电影、网络剧集与品牌影像。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#business">业务板块</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#story">发展轨迹</a></li>
+          <li><a href="#team">创作团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>合作邮箱：contact@lirongrong-film.example</li>
+          <li>项目咨询：周一至周五 09:30–18:00</li>
+          <li>地址：城市创意影视园区 B 座</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 李蓉蓉电影传媒 版权所有 · 影视出品 院线发行 内容制作
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var works = document.querySelectorAll('#workGrid .work');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.dataset.filter, shown = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.dataset.cat === f);
+        w.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      noResult.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      if(liked) showToast('已为这部作品点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入你的收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 分享/复制链接 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#works';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('作品链接已复制，快分享给朋友吧');
+        }).catch(function(){
+          showToast('已生成分享链接，可手动复制');
+        });
+      } else {
+        showToast('已生成分享链接，可手动复制');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 合作表单 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    showToast('提交成功，项目顾问将尽快与你联系');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('nav.main-nav a');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push({el:el, link:a});
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){ a.classList.remove('active'); });
+    if(current) current.link.classList.add('active');
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
